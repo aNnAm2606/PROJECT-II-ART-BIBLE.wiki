@@ -2,6 +2,10 @@
 
 This is a wiki for my university presentation, for Project II about Art Bible for videogames. It is created for educational resaons only, all images and information is taken from the internet. The internet sourses are linked below in "Documentation/Links".
 
+You can find a presentation template for making an art Bible, presentation on what the Art Bible is and the TODOs document in the Repository:
+- [Link to Repository.](https://github.com/aNnAm2606/PROJECT-II-ART-BIBLE)
+- [My GitHub.](https://github.com/aNnAm2606)
+
 # Contents
 
 Here we will be talking about what is an Art Bible and how to make one:
