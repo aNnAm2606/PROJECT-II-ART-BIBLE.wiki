@@ -1,3 +1,7 @@
+# Intro
+
+This is a wiki for my university presentation, for Project II about Art Bible for videogames. It is created for educational resaons only, all images and information is taken from the internet. The internet sourses are linked below in "Documentation/Links".
+
 # Contents
 
 Here we will be talking about what is an Art Bible and how to make one:
